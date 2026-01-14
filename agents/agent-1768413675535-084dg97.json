@@ -1,0 +1,9 @@
+{
+  "id": "agent-1768413675535-084dg97",
+  "name": "Test Agent",
+  "systemPrompt": "",
+  "model": "claude-sonnet-4-5-20250929",
+  "mcpServers": [],
+  "createdAt": "2026-01-14T18:01:15.535Z",
+  "updatedAt": "2026-01-14T18:01:15.535Z"
+}

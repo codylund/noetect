@@ -1,3 +1,6 @@
 {
-  "lastUsedAgentId": "default"
+  "lastUsedAgentId": "default",
+  "defaultAgentAllowedTools": [
+    "Write"
+  ]
 }
